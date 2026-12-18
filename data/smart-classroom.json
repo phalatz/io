@@ -1,0 +1,32 @@
+{
+ "classes": [
+  {
+   "id": "id_mxsig8rs_hjoqco2",
+   "name": "69",
+   "level": "ป.6",
+   "subject": "ภาษาไทย",
+   "term": "2/2569",
+   "color": "#e3502b",
+   "createdAt": "2026-12-18T04:51:11.080Z"
+  }
+ ],
+ "students": [],
+ "assignments": [],
+ "submissions": {},
+ "activities": [],
+ "tests": [],
+ "settings": {
+  "systemName": "Smart Classroom",
+  "teacherName": "",
+  "school": "",
+  "subject": "",
+  "term": "",
+  "assignmentWeight": 60,
+  "activityWeight": 30,
+  "testWeight": 10,
+  "passMark": 60,
+  "latePenalty": 10,
+  "missingPenalty": 0,
+  "absencePenalty": 0
+ }
+}
