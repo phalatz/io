@@ -10,7 +10,21 @@
    "createdAt": "2026-12-18T04:51:11.080Z"
   }
  ],
- "students": [],
+ "students": [
+  {
+   "id": "id_mxsiic08_1w4ru44",
+   "name": "อนุรักษ์",
+   "classId": "id_mxsig8rs_hjoqco2",
+   "className": "69",
+   "level": "ป.6",
+   "no": "ไชยโกฏิ",
+   "gender": "ชาย",
+   "activity": 0,
+   "test": 0,
+   "penalty": 0,
+   "avatarIndex": 0
+  }
+ ],
  "assignments": [],
  "submissions": {},
  "activities": [],
