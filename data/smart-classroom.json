@@ -179,7 +179,8 @@
     "id_mxvnp2lh_5gd7eyb": 15
    },
    "className": "69",
-   "subject": "ภาษาไทย"
+   "subject": "ภาษาไทย",
+   "subjectId": "id_mxvodtme_5ediif9"
   },
   {
    "id": "id_mxvnujvq_s3zgj9e",
@@ -201,7 +202,20 @@
     "id_mxvnp2lh_5gd7eyb": 15
    },
    "className": "69",
-   "subject": "ภาษาไทย"
+   "subject": "ภาษาไทย",
+   "subjectId": "id_mxvodtme_f65086p"
+  }
+ ],
+ "testSubjects": [
+  {
+   "id": "id_mxvodtme_5ediif9",
+   "name": "ภาษาไทย",
+   "className": "69"
+  },
+  {
+   "id": "id_mxvodtme_f65086p",
+   "name": "วิทยาศาสตร์",
+   "className": "69"
   }
  ],
  "settings": {
