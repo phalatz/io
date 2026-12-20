@@ -158,7 +158,18 @@
  "assignments": [],
  "submissions": {},
  "activities": [],
- "tests": [],
+ "tests": [
+  {
+   "id": "id_mxvnrxsr_y8wbrnu",
+   "title": "ภาษาไทย ครั้งที่ 1",
+   "unit": "คำนาม คำกริยา",
+   "type": "หลังเรียน",
+   "maxScore": 15,
+   "scores": {},
+   "className": "69",
+   "subject": "ภาษาไทย"
+  }
+ ],
  "settings": {
   "systemName": "Smart Classroom",
   "teacherName": "",
