@@ -165,7 +165,19 @@
    "unit": "คำนาม คำกริยา",
    "type": "หลังเรียน",
    "maxScore": 15,
-   "scores": {},
+   "scores": {
+    "id_mxsiic08_1w4ru44": 15,
+    "id_mxvmvzpx_ue3k4yj": 15,
+    "id_mxvnp2lh_oy612rw": 15,
+    "id_mxvnp2lh_hycwn5i": 15,
+    "id_mxvnp2lh_t15woqf": 15,
+    "id_mxvnp2lh_iq9l6zv": 15,
+    "id_mxvnp2lh_1kw5dlg": 15,
+    "id_mxvnp2lh_iu7hxvp": 15,
+    "id_mxvnp2lh_l8l906m": 15,
+    "id_mxvnp2lh_wex2mup": 15,
+    "id_mxvnp2lh_5gd7eyb": 15
+   },
    "className": "69",
    "subject": "ภาษาไทย"
   }
